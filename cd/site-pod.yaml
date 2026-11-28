@@ -12,6 +12,10 @@ spec:
       labels:
         app: matjanggu-site
     spec:
+      # Docker Hub wngud1/matjanggu-saju가 비공개라 로그인 정보가 필요하다.
+      # 비밀값은 클러스터에만 둔다(이 레포는 공개): kubectl -n matjanggu create secret docker-registry dockerhub ...
+      imagePullSecrets:
+        - name: dockerhub
       containers:
         - name: site
           # SecretApp/site/Dockerfile로 빌드한 이미지. 태그는 CI(bump-manifest)가 main-<sha>로 바꾼다
