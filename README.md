@@ -12,4 +12,4 @@
 | `cd/site-svc.yaml` | Service (3000) |
 | `cd/ingress.yaml` | 도메인 · TLS(cert-manager letsencrypt-prod) |
 
-도메인이 정해지면 `cd/ingress.yaml`의 `CHANGE-ME` 두 곳을 바꾼다.
+도메인은 `saju.workly.info`. DNS에서 이 이름을 workly.info와 같은 인그레스 주소로 보낸다.

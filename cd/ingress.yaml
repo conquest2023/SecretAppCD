@@ -9,7 +9,7 @@ metadata:
 spec:
   ingressClassName: nginx
   rules:
-    - host: CHANGE-ME.example   # 맞장구 도메인이 정해지면 바꾼다
+    - host: saju.workly.info
       http:
         paths:
           # 공개 웹 (홈페이지 /, 친구 궁합 확인판 /c/demo)
@@ -22,5 +22,5 @@ spec:
                   number: 3000
   tls:
     - hosts:
-        - CHANGE-ME.example
+        - saju.workly.info
       secretName: matjanggu-tls
