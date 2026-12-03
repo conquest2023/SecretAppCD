@@ -19,7 +19,7 @@ spec:
       containers:
         - name: site
           # SecretApp/site/Dockerfile로 빌드한 이미지. 태그는 CI(bump-manifest)가 main-<sha>로 바꾼다
-          image: wngud1/matjanggu-saju:main-57846f9a1ea2865899222c1cb8a5f57b3d707b48
+          image: wngud1/matjanggu-saju:main-53ddcc477cc854017501b04f692134352316f458
           ports:
             - containerPort: 3000
           readinessProbe:
